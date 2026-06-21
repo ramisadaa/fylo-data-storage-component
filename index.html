@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+
+  <title>Frontend Mentor | Fylo data storage component</title>
+</head>
+<body>
+  <main class="page">
+    <h1 class="sr-only">Fylo data storage component</h1>
+
+    <section class="storage" aria-label="Fylo storage usage">
+      <div class="storage__brand-card">
+        <img class="storage__logo" src="./images/logo.svg" alt="Fylo">
+
+        <div class="storage__actions" aria-label="Storage actions">
+          <button class="storage__action" type="button" aria-label="Documents">
+            <img src="./images/icon-document.svg" alt="">
+          </button>
+
+          <button class="storage__action" type="button" aria-label="Folders">
+            <img src="./images/icon-folder.svg" alt="">
+          </button>
+
+          <button class="storage__action" type="button" aria-label="Upload">
+            <img src="./images/icon-upload.svg" alt="">
+          </button>
+        </div>
+      </div>
+
+      <div class="storage__usage-card">
+        <p class="storage__summary">
+          You’ve used <strong>815 GB</strong> of your storage
+        </p>
+
+        <div class="storage__badge" aria-label="185 GB left">
+          <strong>185</strong>
+          <span>GB Left</span>
+        </div>
+
+        <div
+          class="storage__progress"
+          role="progressbar"
+          aria-label="Storage used"
+          aria-valuemin="0"
+          aria-valuemax="1000"
+          aria-valuenow="815"
+        >
+          <span class="storage__progress-fill"></span>
+        </div>
+
+        <div class="storage__limits" aria-hidden="true">
+          <span>0 GB</span>
+          <span>1000 GB</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>.
+    Coded by <a href="#">Rami Abusaada</a>.
+  </footer>
+</body>
+</html>
